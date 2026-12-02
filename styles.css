@@ -2,11 +2,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Arial, sans-serif;
 }
 
 h1 {
   color: #5f1846;
-  font-family: Arial, sans-serif;
 }
 
 p {
